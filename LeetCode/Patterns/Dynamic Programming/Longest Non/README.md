@@ -1,6 +1,6 @@
 # 📝 Longest Non (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element)
+🔗 [Problem Link](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/?envType=daily-question&envId=2026-12-16)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
