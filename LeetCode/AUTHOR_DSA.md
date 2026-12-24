@@ -141,7 +141,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Jump Game
 - [ ] Stone Game
 - [ ] Matchsticks to Square
-- [x] [Bulb Switcher](./Java/Medium/Bulb Switcher/)
+- [x] [Bulb Switcher](./Java/Medium/319. Bulb Switcher/)
 
 ### 📂 MODULE  3.11: COMBINATORIAL ARRAYS Pasca
 - [ ] s Triangle
